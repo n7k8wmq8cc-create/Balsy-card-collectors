@@ -1,0 +1,15 @@
+# 1. Unzip the file you downloaded
+unzip balsy-card-collecting.zip
+cd balsy-card-collecting
+
+# 2. Initialize Git
+git init
+git add .
+git commit -m "Initial commit"
+
+# 3. Add your GitHub remote (replace USERNAME with your GitHub username)
+git remote add origin https://github.com/USERNAME/balsy-card-collecting.git
+
+# 4. Push the files up
+git branch -M main
+git push -u origin main
